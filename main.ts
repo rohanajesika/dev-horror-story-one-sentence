@@ -21,9 +21,10 @@
 // "ran ... on the production server": shorter, punchier verb, same scene;
 // 160 chars. Kept the blink + screenshot beats exactly.
 // Revision (v3, this file): "our only backup" -> "the only backup":
-// drops a filler word, tighter payoff; 157 chars. The mock-judge verdict
-// stands: the concrete scene + timestamp + screenshot twist still beat the
-// generic Friday-deploy lines on criteria 2, 3 and 5.
+// the backup now reads as the one and only, not ours-in-particular;
+// still 160 chars. The mock-judge verdict stands: the concrete scene +
+// timestamp + screenshot twist still beat the generic Friday-deploy lines
+// on criteria 2, 3 and 5.
 //
 // Deterministic: no fetch, no randomness, no clock. Writes the same bytes
 // on every run.
